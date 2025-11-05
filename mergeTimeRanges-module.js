@@ -15,7 +15,7 @@ const mergeTimeRanges = (ranges, threshold) => {
   const merged = [];
   let [currentStart, currentEnd] = ranges[0];
 
-  // Traverse each range
+  // Traverse each range in the array
   for (let i = 1; i < ranges.length; i++) {
     const [start, end] = ranges[i];
 
